@@ -8,7 +8,7 @@ The goal is to build a small library that trains real networks, where every laye
 
 ## Quickstart
 
-You need a C++20 compiler, CMake 3.20+ and [GoogleTest](https://github.com/google/googletest). CMake downloads Eigen if it is not installed.
+You need a C++20 compiler, CMake 3.28+ and [GoogleTest](https://github.com/google/googletest). CMake downloads Eigen if it is not installed.
 
 ```sh
 git clone https://github.com/fluxions-labs/fluxions
