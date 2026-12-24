@@ -4,6 +4,7 @@
 
 #ifndef FLUXIONS_MEM_H
 #define FLUXIONS_MEM_H
+#include <cstddef>
 #include <vector>
 namespace fluxions {
     struct memAllocator {

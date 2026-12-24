@@ -1,6 +1,8 @@
 //
 // Created by Mrinal Chaturvedi on 14/02/26.
 //
+#include <cstddef>
+#include <string>
 #include "mem.h"
 #ifndef FLUXIONS_MEM_POOL_H
 #define FLUXIONS_MEM_POOL_H

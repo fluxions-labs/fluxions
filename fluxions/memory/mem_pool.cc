@@ -1,5 +1,7 @@
 #include "mem_pool.h"
+#include <cstdlib>
 #include <iostream>
+#include <new>
 using namespace fluxions;
 using namespace std;
 
