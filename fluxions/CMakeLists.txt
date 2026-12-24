@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.1)
+cmake_minimum_required(VERSION 3.20)
 project(fluxions LANGUAGES CXX)
 
 include(FetchContent)
@@ -51,10 +51,24 @@ target_link_libraries(test_memory
         pthread
 )
 
-set_target_properties(test_memory PROPERTIES
-        BUILD_RPATH "/opt/anaconda3/lib"
+add_executable(test_core
+        tests/test_core.cpp
 )
 
+target_link_libraries(test_core
+        fluxions_core
+        GTest::gtest
+        GTest::gtest_main
+)
+
+add_executable(linear_layer
+        ${CMAKE_CURRENT_SOURCE_DIR}/../examples/linear_layer.cpp
+)
+
+target_link_libraries(linear_layer
+        fluxions_core
+)
 
 include(GoogleTest)
 gtest_discover_tests(test_memory)
+gtest_discover_tests(test_core)
