@@ -68,4 +68,8 @@ y:
 
 See the [contributing guide](https://github.com/fluxions-labs/.github/blob/main/CONTRIBUTING.md). Design notes are in [fluxions/docs](fluxions/docs).
 
+## License
+
+[MIT](LICENSE)
+
 fluxions is a [Fluxions Labs](https://github.com/fluxions-labs) project.
